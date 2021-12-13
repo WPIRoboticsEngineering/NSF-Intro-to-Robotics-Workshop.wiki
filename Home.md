@@ -31,6 +31,13 @@ The workshop handouts also contain solutions, thing to watch out for, and pointe
 * In the workshop, you will tune the control parameters so that your robot can follow a line and stop when it detects an intersection.
 
 ### Session 3: The heavy lifting
-* In the preliminary activities, you will calculate the load on a motor and (re)design the lifter assembly for better performance.
+* In the preliminary activities, you will calculate the load on a motor and (re)design the lifter assembly for better performance. You will also explore the ultrasonic rangefinder, which you will use to align the robot with the bag.
 * In the workshop, you will program the robot to approach and lift one of the objects (``bags'') for the final project.
 
+### Session 4: Where are we?
+* In the preliminary activities, you will develop a strategy for navigating the arena.
+* In the workshop, you will implement and test your navigation strategy.
+
+### Session 5: The ``free-range bag''
+* In the preliminary activities, you will generate ideas for how you can find and object that is not ``where it is supposed to be.''
+* In the workshop, you will implement a common solution that we ofter see the students using.
