@@ -39,5 +39,5 @@ The workshop handouts also contain solutions, thing to watch out for, and pointe
 * In the workshop, you will implement and test your navigation strategy.
 
 ### Session 5: The ``free-range bag''
-* In the preliminary activities, you will generate ideas for how you can find and object that is not ``where it is supposed to be.''
+* In the preliminary activities, you will generate ideas for how you can find and object that is not "where it is supposed to be."
 * In the workshop, you will implement a common solution that we ofter see the students using.
