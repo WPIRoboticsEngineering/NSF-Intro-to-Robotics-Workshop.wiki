@@ -10,6 +10,8 @@ To complete the project, you will need to prepare a few things:
 * Build your robot according to the Build Instructions (which also contain a Bill of Materials). <link shortly>
 * Construct an arena as laid out in the Project Overview. We typically use a 4'x8' white board with black tape, but you can make the arena significantly smaller, if needed. You can use any smooth, uniformly colored surface for the arena, though you will want to be sure you have good contrast between the surface and the tape used to make the course (see the preliminary activities for the second activity, Keeping on Track, for how to test the line sensors.
 * You may also want to build a figure-8 out of tape. A large figure-8 (3' x 4' or so) is useful for testing, but not strictly necessary.
+* You will need to construct two ``bags'' (see the project description) to be carried by the robot. Any small object with a bail will work -- anything from a soup can with a large paper clip to a 3d printed bucket will work.
+* You will need two flat platforms. In our classes, we use platforms 10 cm on a side with heights of 4 cm and 8cm, but any small, flat surface will work.
 
 # Workshop activities
 
@@ -29,5 +31,6 @@ The workshop handouts also contain solutions, thing to watch out for, and pointe
 * In the workshop, you will tune the control parameters so that your robot can follow a line and stop when it detects an intersection.
 
 ### Session 3: The heavy lifting
-* In the preliminary activities, you will calculate the load on a motor and (re)design the lifter assembly 
+* In the preliminary activities, you will calculate the load on a motor and (re)design the lifter assembly for better performance.
+* In the workshop, you will program the robot to approach and lift one of the objects (``bags'') for the final project.
 
