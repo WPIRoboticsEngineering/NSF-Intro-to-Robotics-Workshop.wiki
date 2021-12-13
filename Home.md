@@ -11,8 +11,23 @@ To complete the project, you will need to prepare a few things:
 * Construct an arena as laid out in the Project Overview. We typically use a 4'x8' white board with black tape, but you can make the arena significantly smaller, if needed. You can use any smooth, uniformly colored surface for the arena, though you will want to be sure you have good contrast between the surface and the tape used to make the course (see the preliminary activities for the second activity, Keeping on Track, for how to test the line sensors.
 * You may also want to build a figure-8 out of tape. A large figure-8 (3' x 4' or so) is useful for testing, but not strictly necessary.
 
+# Workshop activities
+
 ## Format of the activities
 
 Each of the activities includes a set of preparation activities and a set of workshop activities. Because time in the workshop is limited, you are highly encouraged to do the preparation activities on your own before the workshop. For each session of the workshop, however, we'll give you code that is ready to go for that session.
 
 The workshop handouts also contain solutions, thing to watch out for, and pointers for what you could do in a class.
+
+## Topics
+### Session 1: Move it! <link to follow>
+* The preliminary activities will help you get familiar with the commands that are used to control the robot as well as the style used for coding the project. You will explore how to read an IR remote control, command the wheels to move, and tune the control parameters.
+* In the workshop, you will tune the robot's kinematic parameters so that it produces reliable motion.
+
+### Session 2: Staying on track. <link to follow>
+* In the preliminary activities, you will explore the line sensor and analog-to-digital conversion, along with the logic behind detecting events.
+* In the workshop, you will tune the control parameters so that your robot can follow a line and stop when it detects an intersection.
+
+### Session 3: The heavy lifting
+* In the preliminary activities, you will calculate the load on a motor and (re)design the lifter assembly 
+
