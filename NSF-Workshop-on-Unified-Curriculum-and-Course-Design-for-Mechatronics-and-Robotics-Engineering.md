@@ -9,7 +9,7 @@ Over the course of the workshop, you will complete several of the activities fro
 The Project Overview <link to follow shortly> describes what your robot will have to do to complete the challenge. Each of the workshop activities is designed to add functionality to your robot until it can complete the challenge.
 
 To complete the project, you will need to prepare a few things:
-* Build your robot according to the Build Instructions (which also contain a Bill of Materials). <link shortly>
+* Build your robot according to the [Build Instructions](https://github.com/WPIRoboticsEngineering/NSF-Intro-to-Robotics-Workshop/blob/main/activities/build%20instructions/build%20instructions.pdf) (which also contain a Bill of Materials). <link shortly>
 * Construct an arena as laid out in the Project Overview. We typically use a 4'x8' white board with black tape, but you can make the arena significantly smaller, if needed. You can use any smooth, uniformly colored surface for the arena, though you will want to be sure you have good contrast between the surface and the tape used to make the course (see the preliminary activities for the second activity, Keeping on Track, for how to test the line sensors.
 * You may also want to build a figure-8 out of tape. A large figure-8 (3' x 4' or so) is useful for testing, but not strictly necessary.
 * You will need to construct two ``bags'' (see the project description) to be carried by the robot. Any small object with a bail will work -- anything from a soup can with a large paper clip to a 3d printed bucket will work.
