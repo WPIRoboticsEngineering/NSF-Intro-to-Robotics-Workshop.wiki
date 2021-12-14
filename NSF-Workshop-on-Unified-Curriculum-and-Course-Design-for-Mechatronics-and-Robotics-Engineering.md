@@ -1,5 +1,3 @@
-(preliminary)
-
 # Introduction
 
 Welcome to the NSF Workshop on Unified Curriculum and Course Design for Mechatronics and Robotics Engineering! 
