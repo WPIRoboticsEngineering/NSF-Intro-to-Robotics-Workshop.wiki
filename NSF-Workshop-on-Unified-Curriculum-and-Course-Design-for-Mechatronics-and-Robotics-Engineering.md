@@ -47,3 +47,7 @@ The workshop handouts also contain solutions, thing to watch out for, and pointe
 ### Introduction to the IMU
 ### Introduction to Path Planning
 ### Other topics
+
+# Contact
+
+If you have questions about your robot or getting set up, please email michaelg@wpi.edu or glewin@wpi.edu.
