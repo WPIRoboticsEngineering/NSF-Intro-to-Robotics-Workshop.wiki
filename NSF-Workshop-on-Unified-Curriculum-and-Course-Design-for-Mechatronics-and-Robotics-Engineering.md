@@ -26,6 +26,7 @@ The workshop handouts also contain solutions, thing to watch out for, and pointe
 ### Session 1: Move it! <link to follow>
 * The preliminary activities will help you get familiar with the commands that are used to control the robot as well as the style used for coding the project. You will explore how to read an IR remote control, command the wheels to move, and tune the control parameters.
 * In the workshop, you will tune the robot's kinematic parameters so that it produces reliable motion.
+* You can find the activity handout [here](https://github.com/WPIRoboticsEngineering/NSF-Intro-to-Robotics-Workshop/blob/main/activities/activity01.move-it/act01.move-it.pdf) or by navigating to the activities folder.
 
 ### Session 2: Staying on track. <link to follow>
 * In the preliminary activities, you will explore the line sensor and analog-to-digital conversion, along with the logic behind detecting events.
