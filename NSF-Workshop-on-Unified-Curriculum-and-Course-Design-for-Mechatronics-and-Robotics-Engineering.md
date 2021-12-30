@@ -14,6 +14,8 @@ To complete the project, you will need to prepare a few things:
 * You will need to construct two ``bags'' (see the project description) to be carried by the robot. Any small object with a bail will work -- anything from a soup can with a large paper clip to a 3d printed bucket will work.
 * You will need two flat platforms. In our classes, we use platforms 10 cm on a side with heights of 4 cm and 8cm, but any small, flat surface will work.
 
+Need help getting started? We have two help sessions on Monday, Jan. 3, and Tuesday, Jan. 4, from 1:00 - 3:00 EST. You can join a Zoom session at Meeting ID: 955 5769 0050. You can also send email to glewin@wpi.edu.
+
 # Workshop activities
 
 ## Repositories
