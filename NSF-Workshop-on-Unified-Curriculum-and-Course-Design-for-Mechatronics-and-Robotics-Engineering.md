@@ -16,6 +16,12 @@ To complete the project, you will need to prepare a few things:
 
 # Workshop activities
 
+## Repositories
+
+There are two github repositories related to the workshop:
+* The repo you're visiting now, which contains the activity handouts and other resources, and
+* A [repository of sample codes](https://github.com/WPIRoboticsEngineering/NSF-Intro-to-Robotics-Sample-Codes), including codes or the preliminary activities and codes for the workshop (which are where you will end up if you do the preliminary activities).
+
 ## Format of the activities
 
 Each of the activities includes a set of preparation activities and a set of workshop activities. Because time in the workshop is limited, you are highly encouraged to do the preparation activities on your own before the workshop. For each session of the workshop, however, we'll give you code that is ready to go for that session.
