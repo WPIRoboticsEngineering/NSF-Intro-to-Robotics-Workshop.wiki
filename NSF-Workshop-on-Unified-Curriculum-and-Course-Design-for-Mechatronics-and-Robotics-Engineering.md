@@ -31,10 +31,12 @@ The workshop handouts also contain solutions, thing to watch out for, and pointe
 ### Session 2: Staying on track. <link to follow>
 * In the preliminary activities, you will explore the line sensor and analog-to-digital conversion, along with the logic behind detecting events.
 * In the workshop, you will tune the control parameters so that your robot can follow a line and stop when it detects an intersection.
+* You can find the activity handout [here](https://github.com/WPIRoboticsEngineering/NSF-Intro-to-Robotics-Workshop/blob/main/activities/activity02.on-the-right-path/act02.on-track.pdf) or by navigating to the activities folder.
 
 ### Session 3: The heavy lifting
 * In the preliminary activities, you will calculate the load on a motor and (re)design the lifter assembly for better performance. You will also explore the ultrasonic rangefinder, which you will use to align the robot with the bag.
 * In the workshop, you will program the robot to approach and lift one of the objects (``bags'') for the final project.
+* You can find the activity handout [here](https://github.com/WPIRoboticsEngineering/NSF-Intro-to-Robotics-Workshop/blob/main/activities/activity03.lift-it/act03.lift-it.pdf) or by navigating to the activities folder.
 
 ### Session 4: Where are we?
 * In the preliminary activities, you will develop a strategy for navigating the arena.
