@@ -67,6 +67,9 @@ The workshop handouts also contain solutions, thing to watch out for, and pointe
 ### Activity A4: Avoid-Obstacle and Go-To-Goal
 * In this activity, an optional advanced topic will be introduced. It is an examination of odometry error as a the robot attempts to reach a goal by navigating around an obstacle.
 
-# Contact
+# Contacts
 
-If you have questions about your robot or getting set up, please email michaelg@wpi.edu or glewin@wpi.edu.
+* If you have questions about your robot or getting set up, please email michaelg@wpi.edu or glewin@wpi.edu.
+* For questions or comments about the introductory activities, please contact glewin@wpi.edu.
+* For questions or comments about the advanced activities, please contact berry123@rose-hulman.edu.
+
