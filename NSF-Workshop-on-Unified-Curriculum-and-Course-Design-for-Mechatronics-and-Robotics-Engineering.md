@@ -57,9 +57,14 @@ The workshop handouts also contain solutions, thing to watch out for, and pointe
 * In the workshop, you will implement a common solution that we ofter see the students using.
 
 ## Advanced activities
-### Introduction to the IMU
-### Introduction to Path Planning
-### Other topics
+### Activity A1: Random Wander
+* In this activity, you will use random numbers to generate random movement on the robot to explore its environment.
+### Activity A2: Collision Avoidance
+* In this activity, participants will user sonar feedback to create a bang-bang controller to stop a robot before hitting an obstacle.
+### Activity A3: Smart Wander
+* In this activity, participants will integrate random wander and avoid obstacle behavior. It is an illustration of making a complete state machine or subsumption architecture on a mobile robot.
+### Activity A4: Avoid-Obstacle and Go-To-Goal
+* In this activity, an optional advanced topic will be introduced. It is an examination of odometry error as a the robot attempts to reach a goal by navigating around an obstacle.
 
 # Contact
 
