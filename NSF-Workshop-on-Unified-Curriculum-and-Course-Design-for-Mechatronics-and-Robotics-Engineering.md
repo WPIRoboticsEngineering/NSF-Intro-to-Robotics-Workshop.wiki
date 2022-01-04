@@ -57,6 +57,7 @@ The workshop handouts also contain solutions, thing to watch out for, and pointe
 * In the workshop, you will implement a common solution that we ofter see the students using.
 
 ## Advanced activities
+* You can find the Advanced activity handout [here](https://github.com/WPIRoboticsEngineering/NSF-Intro-to-Robotics-Workshop/blob/main/activities/activityAdv.random-wander/ActA%20-%20Avoid%20Obstacle%20%26%20Random%20Wander.pdf) or by navigating to the activities folder.
 ### Activity A1: Random Wander
 * In this activity, you will use random numbers to generate random movement on the robot to explore its environment.
 ### Activity A2: Collision Avoidance
