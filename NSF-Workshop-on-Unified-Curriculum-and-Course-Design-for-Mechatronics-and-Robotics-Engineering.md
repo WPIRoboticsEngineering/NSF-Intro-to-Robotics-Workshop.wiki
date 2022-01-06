@@ -25,6 +25,7 @@ Need help getting started? We have two help sessions on Monday, Jan. 3, and Tues
 There are two github repositories that you will visit to complete the workshop:
 * The repo you're visiting now, which contains the activity handouts and other resources, and
 * A [repository of sample codes](https://github.com/WPIRoboticsEngineering/NSF-Intro-to-Robotics-Sample-Codes), including codes or the preliminary activities and codes for the workshop (which are where you will end up if you do the preliminary activities).
+* There is a [repo of solution codes](https://github.com/WPIRoboticsEngineering/NSF-Workshop-Solutions) for the activities that we addressed in class. You will need to customize the solutions for your arena and you're encouraged to "finish up" the solutions -- not everything has been implemented!
 
 There are also library repositories, but you do not need to download those -- they are linked from within the example codes.
 
