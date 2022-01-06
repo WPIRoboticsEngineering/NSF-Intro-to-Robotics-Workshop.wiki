@@ -1,8 +1,10 @@
 # Introduction
 
-Welcome to the NSF Workshop on Unified Curriculum and Course Design for Mechatronics and Robotics Engineering! 
+Welcome to the NSF Workshop on Unified Curriculum and Course Design for Mechatronics and Robotics Engineering!
 
 Over the course of the workshop, you will complete several of the activities from WPI's Introduction to Robotics course, culminating in a highly successful final project that we developed in response to remote learning needs under the covid pandemic.
+
+Videos from Day 1 can be found [here](https://github.com/WPIRoboticsEngineering/NSF-Intro-to-Robotics-Workshop/wiki/Videos-from-the-workshop).
 
 The [Project Overview](https://github.com/WPIRoboticsEngineering/NSF-Intro-to-Robotics-Workshop/blob/main/activities/project-description.pdf) describes what your robot will have to do to complete the challenge. Each of the workshop activities is designed to add functionality to your robot until it can complete the challenge.
 
