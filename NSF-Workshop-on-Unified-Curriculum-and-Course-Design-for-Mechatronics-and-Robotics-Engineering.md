@@ -6,6 +6,8 @@ Over the course of the workshop, you will complete several of the activities fro
 
 Videos from Day 1 can be found [here](https://github.com/WPIRoboticsEngineering/NSF-Intro-to-Robotics-Workshop/wiki/Videos-from-the-workshop).
 
+Papers from the FOMRE Group can be found [here](https://github.com/WPIRoboticsEngineering/NSF-Intro-to-Robotics-Workshop/tree/main/papers).
+
 The [Project Overview](https://github.com/WPIRoboticsEngineering/NSF-Intro-to-Robotics-Workshop/blob/main/activities/project-description.pdf) describes what your robot will have to do to complete the challenge. Each of the workshop activities is designed to add functionality to your robot until it can complete the challenge.
 
 To complete the project, you will need to prepare a few things:
