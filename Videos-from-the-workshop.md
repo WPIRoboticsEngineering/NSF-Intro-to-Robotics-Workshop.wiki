@@ -19,3 +19,7 @@
 [Day 2, Session 4: Advanced Activities I](https://wpi.zoom.us/rec/share/I0OaYGHTOd5VPe36A4hdO5Dzbc4h3A1KUMRmZ45i5v2JRBzFpvMetJkC8QiITSJK.P3yRzGmvMBVR9Edi?startTime=1641496264000)
 
 [Day 2, Session 5: Advanced Activities II](https://wpi.zoom.us/rec/share/I0OaYGHTOd5VPe36A4hdO5Dzbc4h3A1KUMRmZ45i5v2JRBzFpvMetJkC8QiITSJK.P3yRzGmvMBVR9Edi?startTime=1641503149000)
+
+---
+
+[Carlotta's playlist for her flipped class](https://www.youtube.com/playlist?list=PLBK7yyieyrAaZX8IUl9V9UJ62nWIZu6tB)
