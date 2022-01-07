@@ -8,6 +8,8 @@
 
 [Day 1, Session 5: Wrap-up and Prep for Thursday](https://wpi.zoom.us/rec/share/jY55qRPwoZ5ELdTty712H7pNg2PF_FT8pVGrFbTxQyZ-7TsVSiV9dAGFd6T9xHbi.LZciDQS2j74zO1jQ?startTime=1641421367000)
 
+---
+
 [Day 2, Session 1: Activity 4 Recap and Demos](https://wpi.zoom.us/rec/share/I0OaYGHTOd5VPe36A4hdO5Dzbc4h3A1KUMRmZ45i5v2JRBzFpvMetJkC8QiITSJK.P3yRzGmvMBVR9Edi?startTime=1641486863000)
 
 [Day 2, Session 2: Curriculum II](https://wpi.zoom.us/rec/share/I0OaYGHTOd5VPe36A4hdO5Dzbc4h3A1KUMRmZ45i5v2JRBzFpvMetJkC8QiITSJK.P3yRzGmvMBVR9Edi?startTime=1641492102000)
