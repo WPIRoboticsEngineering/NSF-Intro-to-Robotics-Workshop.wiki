@@ -24,6 +24,12 @@
 
 [Day 3, Session 1: Hardware and Software](https://wpi.zoom.us/rec/share/3kBiGIJ8p7oEYUwO3ad53jT7VWT7OjaaXGBOjs9kC44bNLLdLfLts87TKv_gSuqu.etAFnfZIlcJC8BEG?startTime=1641573114000)
 
+[Day 3, Session 2: Breakout Room Reporting I](https://wpi.zoom.us/rec/share/3kBiGIJ8p7oEYUwO3ad53jT7VWT7OjaaXGBOjs9kC44bNLLdLfLts87TKv_gSuqu.etAFnfZIlcJC8BEG?startTime=1641580746000)
+
+[Day 3, Session 3: Breakout Room Reporting II](https://wpi.zoom.us/rec/share/3kBiGIJ8p7oEYUwO3ad53jT7VWT7OjaaXGBOjs9kC44bNLLdLfLts87TKv_gSuqu.etAFnfZIlcJC8BEG?startTime=1641583239000)
+
+[Day 3, Session 4: Open Discussion and Wrap-up](https://wpi.zoom.us/rec/share/3kBiGIJ8p7oEYUwO3ad53jT7VWT7OjaaXGBOjs9kC44bNLLdLfLts87TKv_gSuqu.etAFnfZIlcJC8BEG?startTime=1641585759000)
+
 ---
 
 [Carlotta's playlist for her flipped class](https://www.youtube.com/playlist?list=PLBK7yyieyrAaZX8IUl9V9UJ62nWIZu6tB)
