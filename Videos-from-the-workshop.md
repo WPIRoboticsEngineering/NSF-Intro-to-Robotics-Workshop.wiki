@@ -22,4 +22,8 @@
 
 ---
 
+[Day 3, Session 1: Hardware and Software](https://wpi.zoom.us/rec/share/3kBiGIJ8p7oEYUwO3ad53jT7VWT7OjaaXGBOjs9kC44bNLLdLfLts87TKv_gSuqu.etAFnfZIlcJC8BEG?startTime=1641573114000)
+
+---
+
 [Carlotta's playlist for her flipped class](https://www.youtube.com/playlist?list=PLBK7yyieyrAaZX8IUl9V9UJ62nWIZu6tB)
